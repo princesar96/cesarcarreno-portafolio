@@ -1096,3 +1096,15 @@ section.sv{padding:80px 0 96px;background:var(--ink);border-top:5px solid var(--
   .sv-title{font-size:.92rem;}
 }
 @media (max-width:460px){.sv-gallery{grid-template-columns:1fr;}.sv-item:nth-child(n){margin-top:0;}.sv-embed{aspect-ratio:9/16.5;}}
+
+/* ---- Audiovisual: encabezado compacto y título Videoclips ---- */
+section.av-intro{padding:36px 0 40px;}
+.av-intro-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px;align-items:end;}
+.av-intro .section-head{margin-bottom:0;max-width:none;}
+.av-intro p.lede{margin:16px 0 0;max-width:46ch;}
+.av-intro .av-stats{grid-template-columns:repeat(2,1fr);gap:18px 24px;margin-top:0;max-width:none;justify-content:stretch;padding:18px 0 16px;}
+.av-intro .av-stats .stat{font-size:2rem;}
+@media (max-width:820px){.av-intro-grid{grid-template-columns:1fr;gap:26px;}}
+section.avh{padding-top:56px;}
+.avh-title{margin-bottom:22px;}
+.avh-title h2{font-size:clamp(2.6rem,7vw,4.6rem);line-height:.95;margin:10px 0 0;}

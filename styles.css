@@ -1174,3 +1174,13 @@ section.sv{padding:64px 0 96px;}
 @media (prefers-reduced-motion:reduce){.hero-down svg{animation:none;}}
 @media (max-width:640px){.hero-down{margin-top:24px;}}
 #resultados{scroll-margin-top:80px;}
+
+/* ---- Portada: flecha en el hueco bajo las etiquetas y círculo naranjo ---- */
+.hero-grid .hero-down{grid-area:tags;align-self:end;justify-self:end;margin:0;}
+.hero-card{background:var(--red);border-color:var(--paper);}
+.hero-bio,.hero-org{color:var(--paper);font-weight:700;}
+.hero-org a.inline-link,.hero-org a.inline-link:hover{color:var(--paper);text-decoration-color:var(--paper);}
+@media (max-width:640px){
+  .hero-grid{grid-template-areas:"main" "photo" "card" "tags" "down";}
+  .hero-grid .hero-down{grid-area:down;justify-self:center;align-self:center;margin-top:26px;}
+}

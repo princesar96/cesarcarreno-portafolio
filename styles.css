@@ -1161,3 +1161,16 @@ section.sv{padding:64px 0 96px;}
   .hero-card{width:min(100%,360px);margin:30px auto 0;padding:0 9.5vw;}
   .hero-bio,.hero-org{font-size:clamp(.76rem,3.5vw,.92rem);line-height:1.5;}
 }
+
+/* ---- Portada: flecha para bajar ---- */
+.hero-down{
+  display:flex;align-items:center;justify-content:center;width:46px;height:46px;margin:30px auto 0;
+  border:2px solid rgba(255,255,255,.7);border-radius:50%;color:var(--paper);text-decoration:none;
+  transition:background .2s ease,border-color .2s ease,color .2s ease;
+}
+.hero-down svg{animation:heroBob 1.8s ease-in-out infinite;}
+.hero-down:hover,.hero-down:focus-visible{background:var(--red);border-color:var(--red);}
+@keyframes heroBob{0%,100%{transform:translateY(-2px);}50%{transform:translateY(3px);}}
+@media (prefers-reduced-motion:reduce){.hero-down svg{animation:none;}}
+@media (max-width:640px){.hero-down{margin-top:24px;}}
+#resultados{scroll-margin-top:80px;}

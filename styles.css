@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&display=swap');
 
 :root{
   --paper:#FFFFFF;
@@ -13,7 +13,7 @@
   --panel:#F6E3D2;
   --panel-hover:#EFD4B8;
   --display:'Fraunces',Georgia,serif;
-  --body:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+  --body:'Fraunces',Georgia,serif;
   --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
   --max:1180px;
 }
@@ -1184,3 +1184,7 @@ section.sv{padding:64px 0 96px;}
   .hero-grid{grid-template-areas:"main" "photo" "card" "tags" "down";}
   .hero-grid .hero-down{grid-area:down;justify-self:center;align-self:center;margin-top:26px;}
 }
+
+/* ---- Tipografía: solo Fraunces y IBM Plex Mono ---- */
+.hero-bio,.hero-org{font-family:var(--display);font-weight:700;font-variation-settings:"opsz" 18;}
+.contact-info,.contact-info dd{min-width:0;overflow-wrap:anywhere;}
